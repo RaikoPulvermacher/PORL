@@ -41,7 +41,7 @@ Vorgeschlagene Reinvestitionsstufen:
 | Aktiengesellschaften und Pharmaindustrie (noch genauer abzugrenzen) | 50 % |
 | Militärische Nutzung außerhalb der sozialen oder humanitären Ausnahme | 90 % |
 
-Die Stufen dienen der zweckgebundenen Rückführung wirtschaftlicher Erträge in unabhängige offene Forschung und nicht der persönlichen Vergütung des Lizenzgebers. Die genaue Bemessungsgrundlage (z. B. zurechenbarer Umsatz oder Gewinn), Ertragszurechnung, Zeiträume, Berechnung bei konzerninternen Leistungen, Nachweise, Zahlungsfristen und Abgrenzung der Kategorien werden noch festgelegt. Die Prozentsätze sind Entwurfsvorschläge, keine derzeit geschuldeten Zahlungen.
+Die Stufen dienen der zweckgebundenen Rückführung wirtschaftlicher Erträge in unabhängige offene Forschung und nicht der persönlichen Vergütung des Lizenzgebers. Verbindlicher konzeptioneller Ausgangspunkt der vorgesehenen Reinvestitionsstufen ist ausschließlich der Reingewinn aus der zurechenbaren wirtschaftlichen Verwertung der PORL-basierten Entwicklung, nicht der Umsatz. Die genaue Definition des Reingewinns (insbesondere abzugsfähige Aufwendungen, Steuern, Behandlung der Reinvestition selbst, Verlustvorträge und Verrechnung), Gewinnzurechnung, Zeiträume, Berechnung bei konzerninternen Leistungen, Nachweise, Zahlungsfristen und Abgrenzung der Kategorien werden vor Freigabe festgelegt. Die Prozentsätze sind Entwurfsvorschläge, keine derzeit geschuldeten Zahlungen.
 
 Für militärische Organisationen ist die konkret nachweisbare Verwendung relevant: humanitäre Unterstützung, Katastrophenhilfe oder ausschließlich soziale Logistik sollen unter die soziale Stufe fallen können. Gemischte Zwecke bedürfen einer nachvollziehbaren Zuordnung. Für geheime oder nicht gewinnorientierte Nutzung ist die Bemessung und Nachweisbarkeit ungeklärt; dieser Entwurf beansprucht keinen Zugriff auf geschützte Informationen. Ein grundsätzliches Verbot nicht-humanitärer militärischer Nutzung ist als alternative Regelungsentscheidung ausdrücklich offen.
 
@@ -93,7 +93,7 @@ Disclosure of research data is distinct from permission to commercially use a pa
 | Joint-stock companies and pharmaceutical industry (classification pending) | 50% |
 | Military use outside the social or humanitarian exception | 90% |
 
-The proposed rates are to finance independent open research, not personal remuneration of the licensor. The assessment base (e.g. attributable revenue or profit), allocation, periods, intra-group handling, reporting, deadlines and category boundaries remain open. No payment is due under this draft. Directly demonstrable humanitarian, disaster-relief and exclusively social logistics activities are intended to qualify for the social tier regardless of the organization. Mixed and classified uses require further rules; the draft asserts no right to classified information. A prohibition on non-humanitarian military use remains an open alternative.
+The proposed rates are to finance independent open research, not personal remuneration of the licensor. The intended assessment base for the reinvestment tiers is exclusively net profit attributable to the commercial exploitation of the PORL-based development, not revenue. The exact definition of net profit (including deductible expenses, taxes, treatment of the reinvestment itself, loss carryforwards and offsetting), allocation, periods, intra-group handling, reporting, deadlines and category boundaries must be determined before release. No payment is due under this draft. Directly demonstrable humanitarian, disaster-relief and exclusively social logistics activities are intended to qualify for the social tier regardless of the organization. Mixed and classified uses require further rules; the draft asserts no right to classified information. A prohibition on non-humanitarian military use remains an open alternative.
 
 ### 4. Independent research funding
 Reinvestment should be evidenced through genuinely independent open research projects, not internal budgets, controlled affiliates, self-established projects, consideration or financial flows back to the obligated party. Rules against double-counting, eligibility, independence, documentation and dispute resolution remain to be developed. Example external structures such as SPRIND or Project Management Jülich are illustrative only; any use of such channels requires their consent and a legally feasible mechanism.
@@ -106,7 +106,7 @@ The liability and user responsibility provisions of the included PORL 1.x extens
 ## Offene Entscheidungen / Open decisions
 
 - Abgeschlossene Liste der tatsächlich freigegebenen 1.x-Erweiterungen und deren DOI aufnehmen.
-- Bemessungsgrundlage, Kategorien, Zuordnungs- und Nachweispflichten präzisieren.
+- Reingewinn als Bemessungsgrundlage festgelegt; seine genaue buchhalterische Definition, Kategorien, Zuordnungs- und Nachweispflichten präzisieren.
 - Patentlizenzumfang, Offenlegungsgrenzen und Ausgangsrechte konkretisieren.
 - Militärische Nutzung: 90%-Stufe oder Verbot außerhalb humanitärer Zwecke verbindlich entscheiden.
 - Geeignete unabhängige Förderwege und Akzeptanz der möglichen Empfänger verifizieren.
